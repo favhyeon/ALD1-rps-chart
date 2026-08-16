@@ -222,23 +222,21 @@ function applyRpsSizing(numCols) {
 }
 
 /* ==========================================
-   공수 표 - 열이 3개(8인, 3-3-2)에서 2개(7인, 4-3)로 줄어들 때
-   칸 너비(px)는 그대로 유지하고, 좌우 여백만 비율을 고정한 채
-   함께 줄어들도록 하기 위한 기준값. (3열 기준 디자인값에서 역산) */
+   공수 표 - 열이 3개(8인)에서 2개(7인)로 줄어들 때, 칸 너비를 3열 기준 그대로
+   두면(원래 디자인) 좌우에 빈 여백이 남고, 2열 전체 폭(1580px)에 맞춰 꽉 채우면
+   칸이 거의 2배 가까이 넓어져 글자칸 비율이 어색해진다. 그 중간으로, 열 개수가
+   줄어든 비율의 제곱근만큼만 칸 너비를 넓혀서 여백도 과하지 않고 칸도 과하게
+   길어지지 않는 선에서 맞춘다. 좌우 여백(padding)은 항상 기본값으로 고정. */
 const LR_BASE_COLS = 3;
-const LR_BASE_PADDING_X = 50;   // #captureAreaLr 기본 좌우 padding
+const LR_BASE_PADDING_X = 50;   // #captureAreaLr 기본 좌우 padding (항상 고정)
 const LR_GAP_X = 50;            // .lr-grid 열 사이 간격(column-gap)
 const LR_BASE_CONTENT_W = BASE_DESKTOP_CAPTURE_WIDTH - LR_BASE_PADDING_X * 2; // 1580
-const LR_COL_W = (LR_BASE_CONTENT_W - LR_GAP_X * (LR_BASE_COLS - 1)) / LR_BASE_COLS; // 3열 기준 칸 너비
-const LR_PADDING_RATIO = LR_BASE_PADDING_X / LR_BASE_CONTENT_W; // 여백 비율(고정)
+const LR_COL_W = (LR_BASE_CONTENT_W - LR_GAP_X * (LR_BASE_COLS - 1)) / LR_BASE_COLS; // 3열 기준 칸 너비(약 493px)
 
-/* 공수 표 칸 크기를 고정한 채, 열 개수(2 또는 3)에 맞춰 캡처 영역 너비와
-   좌우 여백을 다시 계산해 적용. 여백이 과하게 남지 않도록 RPS와 같은 방식으로
-   콘텐츠 너비에 비례한 여백을 유지한다. */
 function applyLrSizing(numCols) {
-    const contentW = LR_COL_W * numCols + LR_GAP_X * (numCols - 1);
-    const paddingX = contentW * LR_PADDING_RATIO;
-    const captureW = contentW + paddingX * 2;
+    const colW = LR_COL_W * Math.sqrt(LR_BASE_COLS / numCols);
+    const contentW = colW * numCols + LR_GAP_X * (numCols - 1);
+    const captureW = contentW + LR_BASE_PADDING_X * 2;
 
     currentLrCaptureWidth = captureW;
     lrGrid.style.setProperty("--lr-cols", numCols);
@@ -253,8 +251,8 @@ function applyLrSizing(numCols) {
     }
 
     captureAreaLr.style.width = `${captureW}px`;
-    captureAreaLr.style.paddingLeft = `${paddingX}px`;
-    captureAreaLr.style.paddingRight = `${paddingX}px`;
+    captureAreaLr.style.paddingLeft = `${LR_BASE_PADDING_X}px`;
+    captureAreaLr.style.paddingRight = `${LR_BASE_PADDING_X}px`;
     lrGrid.style.width = `${contentW}px`;
 }
 
