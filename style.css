@@ -954,6 +954,8 @@ button:hover {
 
     .lr-row {
         gap: 14px;
+        grid-column: auto !important;
+        grid-row: auto !important;
     }
 
     .lr-avatar {
