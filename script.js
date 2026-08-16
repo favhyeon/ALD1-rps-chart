@@ -86,12 +86,12 @@ const PAIR_NAMES = {
     "gunwoo-anshin": "건신", // 건우-안신
     "gunwoo-sanghyun": "건삿", // 건우-상현
     // ---- 상원 (행) ----
-    "sangwon-junseo": "앗물", // 상원-준서
+    "sangwon-junseo": "앗쭌", // 상원-준서
     "sangwon-arno": "앗쟝", // 상원-아르노
     "sangwon-leo": "원렝", // 상원-리오
     "sangwon-gunwoo": "앗건", // 상원-건우
     "sangwon-xinlong": "앗롱", // 상원-씬롱
-    "sangwon-anshin": "앗닞", // 상원-안신
+    "sangwon-anshin": "앗신", // 상원-안신
     "sangwon-sanghyun": "앗현", // 상원-상현
     // ---- 씬롱 (행) ----
     "xinlong-junseo": "롱물", // 씬롱-준서
