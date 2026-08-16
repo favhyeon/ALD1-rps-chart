@@ -112,7 +112,7 @@ const PAIR_NAMES = {
     // ---- 상현 (행) ----
     "sanghyun-junseo": "삿쭌", // 상현-준서
     "sanghyun-arno": "삿플", // 상현-아르노
-    "sanghyun-leo": "현렝", // 상현-리오
+    "sanghyun-leo": "삿렝", // 상현-리오
     "sanghyun-gunwoo": "삿건", // 상현-건우
     "sanghyun-sangwon": "현원", // 상현-상원
     "sanghyun-xinlong": "삿롱", // 상현-씬롱
