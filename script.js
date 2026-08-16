@@ -51,8 +51,72 @@ function getActiveMembers() {
 
    멤버 id 목록: junseo, arno, leo, gunwoo, sangwon, xinlong, anshin, sanghyun */
 const PAIR_NAMES = {
-    // 특별히 다르게 표시하고 싶은 조합이 있으면 여기에 추가하세요.
-    // 예: "junseo-arno": "물쟝이",
+    // 아래 값(따옴표 안)만 원하는 이름으로 바꾸면 됩니다.
+    // 형식: "행멤버-열멤버": "표시할 이름",
+    // ---- 준서 (행) ----
+    "junseo-arno": "쭌쟝", // 준서-아르노
+    "junseo-leo": "물렝", // 준서-리오
+    "junseo-gunwoo": "쭌건", // 준서-건우
+    "junseo-sangwon": "쭌앗", // 준서-상원
+    "junseo-xinlong": "물롱", // 준서-씬롱
+    "junseo-anshin": "물닞", // 준서-안신
+    "junseo-sanghyun": "물삿", // 준서-상현
+    // ---- 아르노 (행) ----
+    "arno-junseo": "쟝물", // 아르노-준서
+    "arno-leo": "쟝렝", // 아르노-리오
+    "arno-gunwoo": "쟝건", // 아르노-건우
+    "arno-sangwon": "쟝앗", // 아르노-상원
+    "arno-xinlong": "르롱", // 아르노-씬롱
+    "arno-anshin": "플닞", // 아르노-안신
+    "arno-sanghyun": "플삿", // 아르노-상현
+    // ---- 리오 (행) ----
+    "leo-junseo": "렝물", // 리오-준서
+    "leo-arno": "렝쟝", // 리오-아르노
+    "leo-gunwoo": "렝건", // 리오-건우
+    "leo-sangwon": "렝원", // 리오-상원
+    "leo-xinlong": "렝씬", // 리오-씬롱
+    "leo-anshin": "렝신", // 리오-안신
+    "leo-sanghyun": "렝현", // 리오-상현
+    // ---- 건우 (행) ----
+    "gunwoo-junseo": "건쭌", // 건우-준서
+    "gunwoo-arno": "걵쟝", // 건우-아르노
+    "gunwoo-leo": "건렝", // 건우-리오
+    "gunwoo-sangwon": "건앗", // 건우-상원
+    "gunwoo-xinlong": "건롱", // 건우-씬롱
+    "gunwoo-anshin": "건신", // 건우-안신
+    "gunwoo-sanghyun": "건삿", // 건우-상현
+    // ---- 상원 (행) ----
+    "sangwon-junseo": "앗물", // 상원-준서
+    "sangwon-arno": "앗쟝", // 상원-아르노
+    "sangwon-leo": "원렝", // 상원-리오
+    "sangwon-gunwoo": "앗건", // 상원-건우
+    "sangwon-xinlong": "앗롱", // 상원-씬롱
+    "sangwon-anshin": "앗닞", // 상원-안신
+    "sangwon-sanghyun": "앗현", // 상원-상현
+    // ---- 씬롱 (행) ----
+    "xinlong-junseo": "롱물", // 씬롱-준서
+    "xinlong-arno": "롱쟝", // 씬롱-아르노
+    "xinlong-leo": "씬렝", // 씬롱-리오
+    "xinlong-gunwoo": "씬건", // 씬롱-건우
+    "xinlong-sangwon": "씬앗", // 씬롱-상원
+    "xinlong-anshin": "씬닞", // 씬롱-안신
+    "xinlong-sanghyun": "씬삿", // 씬롱-상현
+    // ---- 안신 (행) ----
+    "anshin-junseo": "닞물", // 안신-준서
+    "anshin-arno": "안쟝", // 안신-아르노
+    "anshin-leo": "닞렝", // 안신-리오
+    "anshin-gunwoo": "닞건", // 안신-건우
+    "anshin-sangwon": "닞원", // 안신-상원
+    "anshin-xinlong": "닞롱", // 안신-씬롱
+    "anshin-sanghyun": "신삿", // 안신-상현
+    // ---- 상현 (행) ----
+    "sanghyun-junseo": "삿쭌", // 상현-준서
+    "sanghyun-arno": "삿플", // 상현-아르노
+    "sanghyun-leo": "현렝", // 상현-리오
+    "sanghyun-gunwoo": "삿건", // 상현-건우
+    "sanghyun-sangwon": "현원", // 상현-상원
+    "sanghyun-xinlong": "삿롱", // 상현-씬롱
+    "sanghyun-anshin": "삿신", // 상현-안신
 };
 
 function getPairName(rowId, colId) {
