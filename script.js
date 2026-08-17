@@ -67,7 +67,7 @@ const PAIR_NAMES = {
     "arno-gunwoo": "쟝건", // 아르노-건우
     "arno-sangwon": "쟝앗", // 아르노-상원
     "arno-xinlong": "르롱", // 아르노-씬롱
-    "arno-anshin": "플닞", // 아르노-안신
+    "arno-anshin": "플신", // 아르노-안신
     "arno-sanghyun": "플삿", // 아르노-상현
     // ---- 리오 (행) ----
     "leo-junseo": "렝물", // 리오-준서
