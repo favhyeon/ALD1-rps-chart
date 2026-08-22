@@ -55,7 +55,7 @@ const PAIR_NAMES = {
     // 형식: "행멤버-열멤버": "표시할 이름",
     // ---- 준서 (행) ----
     "junseo-arno": "쭌쟝", // 준서-아르노
-    "junseo-leo": "물렝", // 준서-리오
+    "junseo-leo": "쭌렝", // 준서-리오
     "junseo-gunwoo": "쭌건", // 준서-건우
     "junseo-sangwon": "쭌앗", // 준서-상원
     "junseo-xinlong": "물롱", // 준서-씬롱
@@ -70,7 +70,7 @@ const PAIR_NAMES = {
     "arno-anshin": "플신", // 아르노-안신
     "arno-sanghyun": "플삿", // 아르노-상현
     // ---- 리오 (행) ----
-    "leo-junseo": "렝물", // 리오-준서
+    "leo-junseo": "렝쭌", // 리오-준서
     "leo-arno": "렝쟝", // 리오-아르노
     "leo-gunwoo": "렝건", // 리오-건우
     "leo-sangwon": "렝원", // 리오-상원
